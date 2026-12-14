@@ -1,6 +1,5 @@
 import Link from 'next/link';
-import { Terminal, Github, Rss, ExternalLink, Facebook, Instagram } from 'lucide-react';
-const footerLinks = {
+import { Github, Rss, ExternalLink, Facebook, Instagram } from 'lucide-react';const footerLinks = {
   Content: [
     { href: '/blog', label: 'Blog' },
     { href: '/blog?category=docker', label: 'Docker' },
@@ -33,10 +32,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="md:col-span-1">
             <Link href="/" className="flex items-center gap-2 mb-4 group">
-              <div className="w-7 h-7 rounded-sm border border-slate-300 dark:border-gray-700 flex items-center justify-center group-hover:border-brand-500 transition-colors duration-200">
-                <Terminal className="w-3.5 h-3.5 text-brand-500" />
-              </div>
-              <span className="font-serif text-sm font-bold text-gray-900 dark:text-white tracking-wide">
+<img src="/logo.png" alt="howtoselfhost logo" className="w-7 h-7 rounded-full" />              <span className="font-serif text-sm font-bold text-gray-900 dark:text-white tracking-wide">
                 howtoselfhost<span className="text-brand-500">.com</span>
               </span>
             </Link>
