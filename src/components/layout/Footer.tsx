@@ -1,6 +1,5 @@
 import Link from 'next/link';
-import { Terminal, Github, Rss, ExternalLink } from 'lucide-react';
-
+import { Terminal, Github, Rss, ExternalLink, Facebook, Instagram } from 'lucide-react';
 const footerLinks = {
   Content: [
     { href: '/blog', label: 'Blog' },
@@ -56,8 +55,7 @@ export default function Footer() {
             </a>
             <div className="flex items-center gap-3 mt-4">
               <a
-                href="https://github.com"
-                target="_blank"
+href="https://github.com/chatbotexpert/howtoselfhost"                target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-400 dark:text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200"
                 aria-label="GitHub"
@@ -71,6 +69,12 @@ export default function Footer() {
               >
                 <Rss className="w-5 h-5" />
               </a>
+              <a href="https://www.facebook.com/profile.php?id=61597414622469" target="_blank" rel="noopener noreferrer" className="text-gray-400 dark:text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200" aria-label="Facebook">
+  <Facebook className="w-5 h-5" />
+</a>
+<a href="https://www.instagram.com/howtoselfhost" target="_blank" rel="noopener noreferrer" className="text-gray-400 dark:text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 transition-colors duration-200" aria-label="Instagram">
+  <Instagram className="w-5 h-5" />
+</a>
             </div>
           </div>
 
