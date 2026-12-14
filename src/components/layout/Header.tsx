@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useState } from 'react';
-import { Menu, X, Terminal, ExternalLink } from 'lucide-react';
+import { Menu, X,  ExternalLink } from 'lucide-react';
 import ThemeToggle from '@/components/ui/ThemeToggle';
 import { cn } from '@/lib/utils';
 
@@ -27,10 +27,7 @@ export default function Header() {
             className="flex items-center gap-2 group"
             onClick={() => setMobileOpen(false)}
           >
-            <div className="w-8 h-8 rounded-sm border border-slate-300 dark:border-gray-700 flex items-center justify-center group-hover:border-brand-500 transition-colors duration-200">
-              <Terminal className="w-4 h-4 text-brand-500" />
-            </div>
-            <span className="font-serif text-lg font-bold text-gray-900 dark:text-white tracking-wide">
+<img src="/logo.png" alt="howtoselfhost logo" className="w-8 h-8 rounded-full" />            <span className="font-serif text-lg font-bold text-gray-900 dark:text-white tracking-wide">
               howtoselfhost
               <span className="text-brand-500">.com</span>
             </span>
